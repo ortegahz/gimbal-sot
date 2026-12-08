@@ -1,0 +1,6 @@
+[submodule "third_party/TaCo-Tracker"]
+	path = third_party/TaCo-Tracker
+	url = https://github.com/TsingWei/TaCo-Tracker
+[submodule "third_party/LightFC"]
+	path = third_party/LightFC
+	url = https://github.com/LiYunfengLYF/LightFC

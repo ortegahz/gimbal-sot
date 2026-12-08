@@ -1,0 +1,40 @@
+# ---- 权重 / 模型产物（一律不入库，走 Google Drive 或仓库外 cache）----
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.rknn
+*.ncnn
+*.bin
+*.param
+*.om
+*.wk
+*.tflite
+*.engine
+*.plan
+
+# ---- 运行产物 ----
+outputs/
+runs/
+build/
+onnx_models/
+results/
+predictions/
+logs/
+*.log
+*.tsv
+*.mp4
+*.avi
+
+# ---- 环境 ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.conda/
+.ipynb_checkpoints/
+.DS_Store
+
+# ---- 本地实验笔记里的临时文件 ----
+scratch/
+tmp/
