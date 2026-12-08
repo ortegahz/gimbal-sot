@@ -1,0 +1,3 @@
+interface:
+  display_name: "Tracking Data Curator"
+  short_description: "跟踪数据接入与增强：RGB+IR 混训、划分防泄漏、GT 分母对账"

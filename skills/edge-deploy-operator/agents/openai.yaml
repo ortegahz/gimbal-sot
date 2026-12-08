@@ -1,0 +1,3 @@
+interface:
+  display_name: "Edge Deploy Operator"
+  short_description: "端侧导出与板上验证：ONNX 转 RKNN/NNIE、数值对齐门、串行一跑一验"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Tracker Gatekeeper"
+  short_description: "跟踪评测与门禁：数值对齐门、逐帧判据、受控 A/B、串行漏斗"

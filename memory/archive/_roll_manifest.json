@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "updated": "2026-12-08 15:10:24",
+  "head_md5": "6c35ee3d4dfe2455611fdf51e12944a7",
+  "head_lines": 175,
+  "live_md5": "237e3f2424a2c7df309fa899cb7aeb3b",
+  "live_lines": 87,
+  "live_sections": [
+    {
+      "label": "1",
+      "title": "工程建立：gimbal-sot 仓库 + 两个上游底座 submodule + 文档骨架",
+      "heading": "## §1（2026-12-08）· 工程建立：gimbal-sot 仓库 + 两个上游底座 submodule + 文档骨架",
+      "start_line": 191
+    },
+    {
+      "label": "2",
+      "title": "代码级核实：参考文档 4 条说法与两个仓库现状不符",
+      "heading": "## §2（2026-12-08）· 代码级核实：参考文档 4 条说法与两个仓库现状不符",
+      "start_line": 222
+    },
+    {
+      "label": "3",
+      "title": "记忆库与 skill 体系建立（照搬 yolo 工程配置方式）",
+      "heading": "## §3（2026-12-08）· 记忆库与 skill 体系建立（照搬 yolo 工程配置方式）",
+      "start_line": 239
+    }
+  ],
+  "archived_body_md5": "d41d8cd98f00b204e9800998ecf8427e",
+  "archived_body_lines": 0,
+  "volumes": []
+}

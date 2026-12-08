@@ -20,13 +20,28 @@
 ```
 gimbal-sot/
 ├── README.md                     # 本文件：总览 / 选型 / 结构 / 快速开始 / 下一步
+├── AGENTS.md                     # 工程铁律摘要 + 目录约定 + memory/skill 纪律（动手前必读）
 ├── .gitmodules                   # 两个上游 submodule 的 url 与路径
-├── .gitignore                    # 权重 (*.pth/*.pt/*.onnx/*.rknn/*.om/*.wk) 与产物一律不入库
+├── .gitignore                    # 权重 (*.pth/*.pt/*.onnx/*.rknn/*.om/*.wk)、产物、.codex/ 一律不入库
 ├── docs/
 │   ├── 00-参考文档-吊舱SOT选型.md   # 用户提供的选型参考原文（原样留存）
 │   ├── 01-选型结论与依据.md         # 选这两个的依据 + 🔴 与参考文档不一致处的代码级核实
 │   ├── 02-吊舱改造清单.md           # 4 项必改外挂 → 具体落点文件/函数 + 判据
 │   └── 03-端侧部署路线.md           # RK3588(RKNN) / Hi3519A 路线、验收门、待验证清单
+├── memory/                       # 🔴 活记忆库（照搬 yolo 配置方式）
+│   ├── README.md                 # 入口说明：有什么 / 写哪 / 怎么找 / 怎么验
+│   ├── memory.md                 # 索引头（§0 铁律速览 … §6 导航表 … §9 文档索引）+ BODY 活章
+│   ├── memory_compact.md         # 5 分钟上手卡
+│   ├── rules.md                  # 铁律正文（含服务器 / 板卡 / NFS / 交叉编译环境）
+│   ├── archive/                  # 归档卷（只增不改）+ _roll_manifest.json 零丢失基准
+│   └── tools/                    # check_memory.py（七道闸门）/ roll_memory.py（幂等滚动）/ _memlib.py
+├── skills/                       # 🔴 方法层唯一真值（4 个 skill）
+│   ├── REGISTRY.md               # 索引 + 路由指南 + 共同铁律 + 命名约束 + 部署与自检
+│   ├── install_project_skills.sh # 白名单双部署（.codex/skills + ~/.codex/skills）+ md5 校验
+│   ├── edge-deploy-operator/     # 端侧导出与板上验证（RKNN / NNIE）
+│   ├── gimbal-adapter-builder/   # 吊舱 4 项外挂落地
+│   ├── tracker-gatekeeper/       # 跟踪评测与门禁
+│   └── tracking-data-curator/    # 跟踪数据接入与增强
 ├── scripts/
 │   └── bootstrap.sh              # 一键拉取 submodule 并打印固定 commit
 └── third_party/
@@ -40,6 +55,9 @@ gimbal-sot/
 src/            # 自研：GMC/陀螺前馈、迟滞状态机+重检测、动态模板门控、导出脚本
 patches/        # 确需改上游时的补丁（记录上游 commit，可重放）
 ```
+
+`.codex/skills/` 是 `install_project_skills.sh` 生成的**部署副本**（repo 级，cwd=本仓库根时生效），
+**已 gitignore、不入库、禁止直接编辑**；唯一真值永远是 `skills/`。
 
 ## 3. 快速开始
 
@@ -103,3 +121,28 @@ Hi3519A 先用 LightFC 做算子可行性探路（**全部待验证，先查官�
 | [`docs/01-选型结论与依据.md`](docs/01-选型结论与依据.md) | 选 TaCo + LightFC 的依据、与参考文档不一致处的核实、两个仓库的实测文件清单 |
 | [`docs/02-吊舱改造清单.md`](docs/02-吊舱改造清单.md) | 4 项外挂 → 具体落点（文件/函数/行号）+ 判据 + 实施顺序 |
 | [`docs/03-端侧部署路线.md`](docs/03-端侧部署路线.md) | RK3588 / Hi3519A 部署步骤、上游自带数值验收门、待验证清单 |
+| [`AGENTS.md`](AGENTS.md) | 工程铁律摘要 + 目录约定 + memory / skill 纪律（**动手前必读**） |
+| [`memory/README.md`](memory/README.md) | 记忆库入口：体系总览 / 新条目写哪 / 怎么找 / 怎么验 / 硬约束 |
+| [`memory/memory.md`](memory/memory.md) | 主档：铁律速览、状态快照、关键真值、基线、环境、最新结论、§6 导航表、活章 |
+| [`memory/rules.md`](memory/rules.md) | 铁律正文（含服务器 / 板卡 / NFS / 交叉编译环境，与 yolo 同环境） |
+| [`memory/memory_compact.md`](memory/memory_compact.md) | 5 分钟上手卡 |
+| [`skills/REGISTRY.md`](skills/REGISTRY.md) | 4 个 skill 的索引与路由指南 |
+
+## 9. 记忆库与 skill 体系（照搬 yolo 工程配置方式）
+
+```bash
+# 记忆库：七道闸门自检 / 预览滚动 / 执行滚动 / 重锚
+python3 memory/tools/check_memory.py
+python3 memory/tools/roll_memory.py --dry
+python3 memory/tools/roll_memory.py
+python3 memory/tools/roll_memory.py --rebuild-manifest
+
+# skill：lint / 部署（双根）/ 只比对
+for d in skills/*/; do [ -f "$d/SKILL.md" ] && python3 ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py "$d"; done
+bash skills/install_project_skills.sh
+bash skills/install_project_skills.sh --check
+```
+
+- **事实进 `memory/`，方法进 `skills/`**，互不复制（`memory/rules.md` §二）。
+- 新章节写 `memory/memory.md` 的 BODY 区 + `--rebuild-manifest`；活区 > 1500 行跑 `roll_memory.py`；**归档卷只增不改**。
+- skill 只改 `skills/` 源，部署副本由脚本生成；🔴 **skill 只在新会话启动时载入**。
