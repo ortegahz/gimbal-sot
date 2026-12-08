@@ -34,6 +34,7 @@ venv/
 .conda/
 .ipynb_checkpoints/
 .DS_Store
+.idea/
 
 # ---- 本地实验笔记里的临时文件 ----
 scratch/
