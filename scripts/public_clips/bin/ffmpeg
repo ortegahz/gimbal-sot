@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""ffmpeg 包装：给**输出文件**（最后一个参数）前插入 `-threads 4`，防止 libx264 按 nproc 扇出。
+
+只在调用既有 `gimbal_osd.py` 时通过 PATH 前置本目录生效；不改既有脚本。
+线程数可用环境变量 PUBLIC_CLIPS_FFMPEG_THREADS 覆盖（默认 4，上限 4）。
+"""
+import os
+import sys
+
+args = sys.argv[1:]
+threads = min(4, max(1, int(os.environ.get("PUBLIC_CLIPS_FFMPEG_THREADS", "4"))))
+if args and not args[-1].startswith("-"):
+    args = args[:-1] + ["-threads", str(threads), args[-1]]
+os.execv("/usr/bin/ffmpeg", ["ffmpeg"] + args)

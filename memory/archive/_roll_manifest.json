@@ -1,31 +1,188 @@
 {
   "version": 1,
-  "updated": "2026-12-08 15:10:24",
-  "head_md5": "6c35ee3d4dfe2455611fdf51e12944a7",
-  "head_lines": 175,
-  "live_md5": "237e3f2424a2c7df309fa899cb7aeb3b",
-  "live_lines": 87,
+  "updated": "2026-12-15 13:10:53",
+  "head_md5": "af9ceb64850cd6ef6580ab6fa9c31409",
+  "head_lines": 271,
+  "live_md5": "389baad6f4a5a6b64ba041b17a446250",
+  "live_lines": 1495,
   "live_sections": [
     {
-      "label": "1",
-      "title": "工程建立：gimbal-sot 仓库 + 两个上游底座 submodule + 文档骨架",
-      "heading": "## §1（2026-12-08）· 工程建立：gimbal-sot 仓库 + 两个上游底座 submodule + 文档骨架",
-      "start_line": 191
+      "label": "6",
+      "title": "VIDEO00011 **整段**（1505 帧）跟踪 + 渲染：`v11_hatch` 目标",
+      "heading": "## §6（2026-12-08）· VIDEO00011 **整段**（1505 帧）跟踪 + 渲染：`v11_hatch` 目标",
+      "start_line": 310
     },
     {
-      "label": "2",
-      "title": "代码级核实：参考文档 4 条说法与两个仓库现状不符",
-      "heading": "## §2（2026-12-08）· 代码级核实：参考文档 4 条说法与两个仓库现状不符",
-      "start_line": 222
+      "label": "7",
+      "title": "DTB70 精度验证（TaCo-T，70 序列全量）+ 逐序列 OSD 渲染",
+      "heading": "## §7（2026-12-09）· DTB70 精度验证（TaCo-T，70 序列全量）+ 逐序列 OSD 渲染",
+      "start_line": 360
     },
     {
-      "label": "3",
-      "title": "记忆库与 skill 体系建立（照搬 yolo 工程配置方式）",
-      "heading": "## §3（2026-12-08）· 记忆库与 skill 体系建立（照搬 yolo 工程配置方式）",
-      "start_line": 239
+      "label": "8",
+      "title": "TaCo-S / TaCo-B 变体对照（DTB70 同源 A/B）",
+      "heading": "## §8（2026-12-09）· TaCo-S / TaCo-B 变体对照（DTB70 同源 A/B）",
+      "start_line": 441
+    },
+    {
+      "label": "9",
+      "title": "DTB70 多算法精度验证（11 模型）+ 全量 OSD 渲染",
+      "heading": "## §9（2026-12-09）· DTB70 多算法精度验证（11 模型）+ 全量 OSD 渲染",
+      "start_line": 492
+    },
+    {
+      "label": "10",
+      "title": "吊舱 harness（外围控制环）实测：四道防线 + 7 臂全量 DTB70 + 5 条吊舱片段重渲染",
+      "heading": "## §10（2026-12-09）· 吊舱 harness（外围控制环）实测：四道防线 + 7 臂全量 DTB70 + 5 条吊舱片段重渲染",
+      "start_line": 585
+    },
+    {
+      "label": "11",
+      "title": "harness 第三波：R3 记账修正 + 路径 C 检测器重捕获（A6）+ 片段重渲染",
+      "heading": "## §11（2026-12-10）· harness 第三波：R3 记账修正 + 路径 C 检测器重捕获（A6）+ 片段重渲染",
+      "start_line": 723
+    },
+    {
+      "label": "12",
+      "title": "第四波：机理修复（GMC 置信门控 / 重捕 Z0 校验）+ 业务门 + Dev/Blind 双分数",
+      "heading": "## §12（2026-12-10）· 第四波：机理修复（GMC 置信门控 / 重捕 Z0 校验）+ 业务门 + Dev/Blind 双分数",
+      "start_line": 776
+    },
+    {
+      "label": "13",
+      "title": "第五波：GMC 目标框排除（A11/A12）+ 单变量门限扫描",
+      "heading": "## §13（2026-12-10）· 第五波：GMC 目标框排除（A11/A12）+ 单变量门限扫描",
+      "start_line": 940
+    },
+    {
+      "label": "14",
+      "title": "第六波：尺度冻结上限 / 非 TRACK 尺寸松弛 / GMC 仅在跟踪不健康时启用",
+      "heading": "## §14（2026-12-10）· 第六波：尺度冻结上限 / 非 TRACK 尺寸松弛 / GMC 仅在跟踪不健康时启用",
+      "start_line": 1170
+    },
+    {
+      "label": "15",
+      "title": "第七波诊断：R4 在「视觉 GMC + 现有三道防线」下**不可达**（结构性互斥）",
+      "heading": "## §15（2026-12-10）· 第七波诊断：R4 在「视觉 GMC + 现有三道防线」下**不可达**（结构性互斥）",
+      "start_line": 1388
+    },
+    {
+      "label": "16",
+      "title": "第八波：DS2（`gmc_downscale=2`）全 70 序列验证 + GMC 门限收紧方向",
+      "heading": "## §16（2026-12-14）· 第八波：DS2（`gmc_downscale=2`）全 70 序列验证 + GMC 门限收紧方向",
+      "start_line": 1420
+    },
+    {
+      "label": "17",
+      "title": "第九波 A：GT-free 组合规则离线研究",
+      "heading": "## §17（2026-12-14）· 第九波 A：GT-free 组合规则离线研究",
+      "start_line": 1496
+    },
+    {
+      "label": "18",
+      "title": "第九波 B：回退 + 几何一致 / 共识 组合规则（离线）",
+      "heading": "## §18（2026-12-14）· 第九波 B：回退 + 几何一致 / 共识 组合规则（离线）",
+      "start_line": 1551
+    },
+    {
+      "label": "19",
+      "title": "第十波：序列级健康度回退 + 两段式 GMC",
+      "heading": "## §19（2026-12-14）· 第十波：序列级健康度回退 + 两段式 GMC",
+      "start_line": 1606
+    },
+    {
+      "label": "20",
+      "title": "第十一波：跟踪器级 TTA（多模板 / 翻转响应融合）",
+      "heading": "## §20（2026-12-15）· 第十一波：跟踪器级 TTA（多模板 / 翻转响应融合）",
+      "start_line": 1671
+    },
+    {
+      "label": "21",
+      "title": "第十二波：翻转对齐修复 + 一致性门控融合 + T1/A0t 泛化",
+      "heading": "## §21（2026-12-15）· 第十二波：翻转对齐修复 + 一致性门控融合 + T1/A0t 泛化",
+      "start_line": 1721
+    },
+    {
+      "label": "22",
+      "title": "阶段总结：第八~十二波结论与当前状态",
+      "heading": "## §22（2026-12-15）· 阶段总结：第八~十二波结论与当前状态",
+      "start_line": 1778
     }
   ],
-  "archived_body_md5": "d41d8cd98f00b204e9800998ecf8427e",
-  "archived_body_lines": 0,
-  "volumes": []
+  "archived_body_md5": "6ec51d30bd864cb7a56df968d3dc56d8",
+  "archived_body_lines": 247,
+  "volumes": [
+    {
+      "vol": "01",
+      "name": "01_主档正文_§1-2_20261208-20261208.md",
+      "path": "archive/01_主档正文_§1-2_20261208-20261208.md",
+      "sec_range": "1-2",
+      "date_from": "20261208",
+      "date_to": "20261208",
+      "lines": 48,
+      "sec_count": 2,
+      "header_lines": 5,
+      "md5": "b1230b5d75f5911c2831e1202d41ab27",
+      "sections": [
+        {
+          "label": "1",
+          "title": "工程建立：gimbal-sot 仓库 + 两个上游底座 submodule + 文档骨架",
+          "heading": "## §1（2026-12-08）· 工程建立：gimbal-sot 仓库 + 两个上游底座 submodule + 文档骨架",
+          "local_line": 6
+        },
+        {
+          "label": "2",
+          "title": "代码级核实：参考文档 4 条说法与两个仓库现状不符",
+          "heading": "## §2（2026-12-08）· 代码级核实：参考文档 4 条说法与两个仓库现状不符",
+          "local_line": 37
+        }
+      ]
+    },
+    {
+      "vol": "02",
+      "name": "02_主档正文_§3-4_20261208-20261208.md",
+      "path": "archive/02_主档正文_§3-4_20261208-20261208.md",
+      "sec_range": "3-4",
+      "date_from": "20261208",
+      "date_to": "20261208",
+      "lines": 134,
+      "sec_count": 2,
+      "header_lines": 5,
+      "md5": "83b2a1f8d75568d0c34e909cead07129",
+      "sections": [
+        {
+          "label": "3",
+          "title": "记忆库与 skill 体系建立（照搬 yolo 工程配置方式）",
+          "heading": "## §3（2026-12-08）· 记忆库与 skill 体系建立（照搬 yolo 工程配置方式）",
+          "local_line": 6
+        },
+        {
+          "label": "4",
+          "title": "用 TaCo-T 在「IQA 判定为好」的可见光视频上跑通跟踪 + 渲染 OSD",
+          "heading": "## §4（2026-12-08）· 用 TaCo-T 在「IQA 判定为好」的可见光视频上跑通跟踪 + 渲染 OSD",
+          "local_line": 45
+        }
+      ]
+    },
+    {
+      "vol": "03",
+      "name": "03_主档正文_§5-5_20261208-20261208.md",
+      "path": "archive/03_主档正文_§5-5_20261208-20261208.md",
+      "sec_range": "5-5",
+      "date_from": "20261208",
+      "date_to": "20261208",
+      "lines": 65,
+      "sec_count": 1,
+      "header_lines": 5,
+      "md5": "adf9abb8a02bd04a9195eaca96b5feb5",
+      "sections": [
+        {
+          "label": "5",
+          "title": "多视频 × 多目标 SOT 批量测试与渲染（8 条 run，每条只跟一个目标）",
+          "heading": "## §5（2026-12-08）· 多视频 × 多目标 SOT 批量测试与渲染（8 条 run，每条只跟一个目标）",
+          "local_line": 6
+        }
+      ]
+    }
+  ]
 }

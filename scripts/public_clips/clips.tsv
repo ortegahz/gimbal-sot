@@ -1,0 +1,9 @@
+# 公开素材（无 GT）单目标跟踪演示 · clip 配置
+# 列：tag <TAB> clip 文件名（相对 $W/video/public_clips/）<TAB> 首帧 init bbox (x,y,w,h) <TAB> 源 fps <TAB> 目标说明
+# init bbox = 看首帧联系表（_analysis/_init/）人工标定后画回确认；⛔ 不用检测器自动定框。
+cat2_1_coverr_white_car_approach_turn_away	cat2_1_coverr_white_car_approach_turn_away.mp4	412,545,676,488	23.976	白色两厢车（整车）
+cat2_2_mixkit_snow_curve_pickups_far_near_far	cat2_2_mixkit_snow_curve_pickups_far_near_far.mp4	498,590,190,242	25.0	雪地白色SUV（带车顶箱，远处小目标；两辆深色皮卡近处经过 = 相似干扰）
+cat2_3_pexels_plaza_suv_approach_pass_away	cat2_3_pexels_plaza_suv_approach_pass_away.mp4	1020,480,178,122	29.682	青蓝SUV（整车，远处小目标）
+cat3_1_pexels_woman_red_tote_toward	cat3_1_pexels_woman_red_tote_toward.mp4	318,586,160,375	23.976	肩挎红色手提袋的行人（整个人）
+cat3_2_pixabay_hiker_red_backpack_pass_away	cat3_2_pixabay_hiker_red_backpack_pass_away_fromf036.mp4	285,262,627,1178	24.0	红色背包徒步者（整个人）；原片 f0-f35 目标未完整入画 ⇒ 从 f36 起裁出派生片段
+cat3_3_pexels_red_backpack_walk_away	cat3_3_pexels_red_backpack_walk_away.mp4	338,0,565,720	24.0	红色背包行人（整个人；上下被画面裁切）

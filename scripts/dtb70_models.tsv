@@ -1,0 +1,13 @@
+# DTB70 多算法评测清单（tab 分隔）。列：
+#   name  tracker  param  repo_name  repo_remote  skip_repo_sync  ckpt
+# repo_remote = 服务器上 repo 的绝对路径；写 - 表示用默认 $REMOTE_ROOT/code/<repo_name>
+# skip_repo_sync = 1 表示直接 import 服务器上已有的 repo（只读，不 rsync）
+AVTrack-deit_tiny	avtrack	deit_tiny_patch16_224	AVTrack	-	0	/mnt/data/siping/datasets/manu/AVTrack/Model/deit_tiny_patch16_224/AVTrack_ep0300.pth.tar
+AVTrack-deit_tiny_distilled	avtrack	deit_tiny_distilled_patch16_224	AVTrack	-	0	/mnt/data/siping/datasets/manu/AVTrack/Model/deit_tiny_distilled_patch16_224/AVTrack_ep0300.pth.tar
+AVTrack-vit_tiny	avtrack	vit_tiny_patch16_224	AVTrack	-	0	/mnt/data/siping/datasets/manu/AVTrack/Model/vit_tiny_patch16_224/AVTrack_ep0300.pth.tar
+AVTrack-vit_tiny_distilled	avtrack	vit_tiny_distilled_patch16_224	AVTrack	-	0	/mnt/data/siping/datasets/manu/AVTrack/Model/vit_tiny_distilled_patch16_224/AVTrack_ep0300.pth.tar
+AVTrack-eva02_tiny	avtrack	eva02_tiny_patch14_224	AVTrack	-	0	/mnt/data/siping/datasets/manu/AVTrack/Model/eva02_tiny_patch14_224/AVTrack_ep0300.pth.tar
+AVTrack-eva02_tiny_distilled	avtrack	eva02_tiny_distilled_patch14_224	AVTrack	-	0	/mnt/data/siping/datasets/manu/AVTrack/Model/eva02_tiny_distilled_patch14_224/AVTrack_ep0300.pth.tar
+ORTrack-deit_tiny	ortrack	deit_tiny_patch16_224	ORTrack-2025SOTA	/mnt/data/siping/code/ORTrack-2025SOTA	1	/mnt/data/siping/code/ORTrack-2025SOTA/output/checkpoints-1/train/ortrack/deit_tiny_patch16_224/ORTrack_ep0300.pth.tar
+ORTrack-deit_tiny_distilled	ortrack	deit_tiny_distilled_patch16_224	ORTrack-2025SOTA	/mnt/data/siping/code/ORTrack-2025SOTA	1	/mnt/data/siping/code/ORTrack-2025SOTA/output/checkpoints-1/train/ortrack/deit_tiny_distilled_patch16_224/ORTrack_ep0300.pth.tar
+AbaViTrack-aba	aba	-	Aba-ViTrack-2023SOTA	/mnt/data/siping/code/Aba-ViTrack-2023SOTA	1	/mnt/data/siping/code/Aba-ViTrack-2023SOTA/checkpoints/ckpt.pth
